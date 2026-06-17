@@ -1,0 +1,15 @@
+@import url(./fonts.css);
+
+:root {
+  --type-1: "Aeonik", sans-serif;
+
+  --color-light:#fff;
+  --color-dark:#000;
+
+  --color-bg:rgba(31, 21, 21, 1);
+
+}
+
+*{margin: 0;padding:0;box-sizing: border-box;}
+body{background-color: var(--color-bg);}
+

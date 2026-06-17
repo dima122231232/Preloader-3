@@ -3,8 +3,7 @@ import "./globals.css";
 import ClientLayout from "@/client-layout";
 
 export const metadata = {
-  title: "Deadlock Studios",
-  description: "MWT BY CODEGRID | MAY 2026",
+  title: "Imagineco",
 };
 
 export default function RootLayout({ children }) {
