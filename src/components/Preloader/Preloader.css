@@ -4,6 +4,7 @@
     height: 100svh;
     overflow: hidden;
     inset: 0;
+    will-change: opacity;
 }
 .thumbnail-wheel {
   position: relative;
