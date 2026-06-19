@@ -20,7 +20,7 @@ const Preloader = () => {
     const bgRef = useRef(null);
 
     useEffect(() => {
-        const totalSlides = 20;
+        const totalSlides = 16;
         const items = [];
 
         const waitForFonts = async () => {
@@ -89,7 +89,7 @@ const Preloader = () => {
 
             const h = window.innerHeight / 4;
             const w = window.innerWidth / 3;
-            const finalRadius = Math.min(h * 3, w * 2) / 2;
+            const finalRadius = Math.min(h * 4, w * 3) / 2;
 
             // gsap.to(preloaderImages[0],{opacity:1,duration:.2})
 
@@ -118,7 +118,7 @@ const Preloader = () => {
                 duration: 0.2,
                 stagger: 0.05,
                 ease: "none",
-                delay:.75,
+                delay:0,
             },"<")
             // .to(split.chars, {
             //     opacity: 0,
@@ -148,12 +148,12 @@ const Preloader = () => {
             },"-=.01")
             .to(preloaderImages[0], {
                 opacity:1,
-                duration: .35,
+                duration: .01,
                 delay:.08,
                 ease: "none"
             },">").to(preloaderImages[1], {
                 opacity:1,
-                duration: .5,
+                duration: .01,
                 delay:.16,
                 ease: "none"
             },">")
@@ -168,14 +168,19 @@ const Preloader = () => {
             },"+.3")
             .to(preloaderImages[0], {
                 opacity:0,
-                duration: .2,
+                duration: .01,
                 ease: "none"
             },">").to(preloaderImages[1], {
                 opacity:0,
-                duration: .2,
-                delay:.2,
+                duration: .01,
+                delay:.08,
                 ease: "none"
             },">").to(preloaderRef.current,{opacity:0,delay:1,duration:.2,ease:"none"})
+            // .to(radiusObj, {
+            //     r: finalRadius*2,
+            //     duration: 3,
+            //     ease: "none"
+            // },"<-=1")
 
 
                 gsap.ticker.add(() => {
